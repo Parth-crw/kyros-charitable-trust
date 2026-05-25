@@ -10,6 +10,9 @@ export const metadata: Metadata = {
 const navLinks = [
   { href: "/", label: "Home" },
   { href: "/programs", label: "Programs" },
+  { href: "/grants", label: "Grants" },
+  { href: "/impact", label: "Impact" },
+  { href: "/volunteer/manage", label: "Volunteer" },
   { href: "/about", label: "About" },
   { href: "/donate", label: "Donate" },
 ];
