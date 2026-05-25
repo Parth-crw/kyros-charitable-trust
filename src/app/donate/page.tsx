@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import DonationForm from "./DonationForm";
 
 export const metadata: Metadata = {
   title: "Donate — Kyros Charitable Trust",
@@ -62,19 +63,13 @@ export default function DonatePage() {
         </p>
       </section>
 
-      {/* Donation Form Placeholder */}
-      <section className="max-w-lg mx-auto bg-gray-50 p-8 rounded-xl text-center">
-        <h2 className="text-xl font-bold mb-3">Donation Portal Coming Soon</h2>
-        <p className="text-gray-500 mb-6">
-          Our secure donation system (Stripe + automated tax receipts) is under active development.
-          In the meantime, please contact us to make a contribution.
+      {/* Stripe Donation Form */}
+      <section className="mb-8">
+        <h2 className="text-2xl font-bold text-center mb-6">Secure Donation</h2>
+        <p className="text-center text-sm text-gray-400 mb-6">
+          Powered by Stripe. All donations are tax-deductible. Automated receipts provided.
         </p>
-        <a
-          href="mailto:donate@kyrostrust.org"
-          className="inline-block px-8 py-3 bg-emerald-700 text-white rounded-lg font-semibold hover:bg-emerald-800 transition-colors"
-        >
-          Email: donate@kyrostrust.org
-        </a>
+        <DonationForm />
       </section>
     </div>
   );
